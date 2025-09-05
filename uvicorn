@@ -1,0 +1,6 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     2118    1930    2118      50020  cons2     197609 15:27:14 /usr/bin/PS
+     1829       1    1829      50524  cons1     197609 14:49:43 /usr/bin/bash
+     1828    1724    1828      24928  cons0     197609 14:46:31 /d/PYTHON PROJECT/.venv/Scripts/uvicorn
+     1929    1829    1929      52588  cons1     197609 15:15:45 /d/PYTHON PROJECT/.venv/Scripts/uvicorn
+     1930       1    1930      43532  cons2     197609 15:26:51 /usr/bin/bash
